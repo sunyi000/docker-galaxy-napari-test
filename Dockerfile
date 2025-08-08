@@ -51,5 +51,5 @@ COPY rc.xml.template /opt/base/etc/openbox/rc.xml.template
 
 WORKDIR /config
 
-RUN mkdir input output && chgrp -R users /config && chmod -R r+w /config && chmod g+s /config && find /config -type d -exec chmod g+xs {} \;
+RUN mkdir input output omero && chgrp -R users /config && chmod -R g+rw /config && chmod g+s /config && find /config -type d -exec chmod g+xs {} \;
 
